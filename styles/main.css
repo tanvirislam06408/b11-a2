@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+.font-primary{
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:400;
+  font-style: normal;
+}
+/* nav related styles */
+.nav-bar{
+    max-width: 1440px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+    margin: 0 auto;
+}
+.nav-item{
+    display: flex;
+    /* flex-direction: row;
+    justify-content: flex-start; */
+    gap:2rem;
+    
+}
+.nav-item > li{
+    /* margin-left: 32px; */
+    list-style: none;
+}
+.nav-item a{
+    text-decoration: none;
+}
+.school{
+ width: 129px;
+height: 2rem;
+font-size: 2rem;
+font-weight: 600;
+}
+.xm{
+    align-items: center;
+}
+.home, .nav-item{
+
+color: var(--Orange, rgba(254, 163, 1, 1));
+font-size: 1.5rem;
+font-weight: 600;
+}
+.btn{
+width: 197px;
+height: 50px;
+border: none;
+border-radius: 12px;
+padding: 10px;
+background: var(--Orange, rgba(254, 163, 1, 1));
+}
+.about{
+    color: rgba(1, 172, 253, 1);
+}
+.fisi{
+    color: rgba(5, 212, 223, 1);
+}
+
+/* shared styles */
+.display-flex{
+    display: flex;
+}
+.hambu{
+    display: none;
+    cursor: pointer;
+}
+.bar{
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: rgb(13, 92, 162);
+}
+
+
+@media screen and (max-width:576px) {
+    .hambu{
+        display: block;
+    }
+    .nav-item, .btn{
+        display: none;
+    }
+}
