@@ -57,8 +57,43 @@ background: var(--Orange, rgba(254, 163, 1, 1));
 .fisi{
     color: rgba(5, 212, 223, 1);
 }
+/* header related */
+.black-button{
+    width: 197px;
+height: 50px;
+border: none;
+border-radius: 12px;
+padding: 10px;
+background: var(--Black, rgba(17, 17, 17, 1));
+color: azure;
+}
+.header-hero{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.header-title{
+font-size: 4rem;
+font-weight: 600;
+}
+.yeallow{
+    color:  var(--Orange, rgba(254, 163, 1, 1));
+}
+.blue{
+    color:  rgba(5, 212, 223, 1);
+}
+
+
+
 
 /* shared styles */
+.rr-color{
+    color: rgba(135, 0, 255, 1);
+}
 .display-flex{
     display: flex;
 }
@@ -66,6 +101,7 @@ background: var(--Orange, rgba(254, 163, 1, 1));
     display: none;
     cursor: pointer;
 }
+/* ends here shared style */
 .bar{
     display: block;
     width: 25px;
@@ -75,6 +111,59 @@ background: var(--Orange, rgba(254, 163, 1, 1));
     transition: all 0.3s ease-in-out;
     background-color: rgb(13, 92, 162);
 }
+.s-title{
+max-width: 350px;
+height: auto;
+  font-size: 2rem;
+font-weight: 600;
+margin: 0 auto;
+
+
+}
+.cucriculumn{
+max-width: 400px;
+height: 476.78px;
+box-sizing: border-box;
+border: 0.94px solid rgba(222, 245, 255, 1);
+border-radius: 18.86px;
+padding: 2rem;
+text-align: center;
+margin-top: 80px;
+ box-shadow: inset 0px 8px 15px rgba(255, 165, 0, 0.25);
+}
+.standerd{
+max-width: 1440px;
+height: auto;
+margin: 0 auto;
+display: flex;
+justify-content: space-between;
+gap: 50px;
+}
+.card-title{
+font-size: 1.5rem;
+font-weight: 600;
+}
+.card-des{
+color: rgba(128, 128, 128, 1);
+font-size: 1rem;
+font-weight: 500;
+}
+.read-more{
+width: 102.92px;
+height: 28.3px;
+background-color: white;
+border: none;
+}
+.hero-tow{
+    background-image: url(../assets/bg.png);
+    max-width: 1440px;
+    height: auto;
+    margin: 0 auto;
+}
+
+
+
+
 
 
 @media screen and (max-width:576px) {
@@ -83,5 +172,20 @@ background: var(--Orange, rgba(254, 163, 1, 1));
     }
     .nav-item, .btn{
         display: none;
+    }
+    .header-hero{
+        flex-direction: column-reverse;
+       
+    }
+    .hero-section{
+       text-align: center;
+    }
+    .standerd{
+        flex-direction: column;
+       align-items: center;
+        
+    }
+    .cucriculumn{
+        margin-top: 10px;
     }
 }
